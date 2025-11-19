@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <img src="./images/book-with-glasses.png" alt="book with glasses">
+        <h1 class="header-h1">My Library</h1>
+        <img src="./images/book-with-roses.png" alt="book with roses">
+    </header>
+
+    <aside class="aside">
+        <button class="new-book-btn">New Book</button> 
+
+        <form class="book-input hidden" action="submit">
+            <label for="title"></label>
+            <input type="text" id="title" placeholder="Title">
+            <label for="author"></label>
+            <input type="text" id="author" placeholder="Author">
+            <label for="pages"></label>
+            <input type="number" id="pages" placeholder="Number of Pages">
+
+            <button class="submit-book">Add Book to Your Library</button>
+        </form>
+
+    </aside>
+
+    <main class="library">
+        <div id="library"></div>
+
+    </main>
+
+
+    <script src="index.js"></script>
+</body>
+</html>
