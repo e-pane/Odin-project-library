@@ -5,23 +5,42 @@ const myLibrary = [
                   ];
 
 //constructor to build a book object//
-function Book(title, author, pages) {
-    this.id = crypto.randomUUID(); 
-    this.title = title;
-    this.author = author;
-    this.pages = pages;
-    this._read = false;
+// function Book(title, author, pages) {
+//     this.id = crypto.randomUUID(); 
+//     this.title = title;
+//     this.author = author;
+//     this.pages = pages;
+//     this._read = false;
+// }
+
+// refactored to use Class
+class Book {
+    constructor(title, author, pages) {
+        this.id = crypto.randomUUID();
+        this.title = title;
+        this.author = author;
+        this.pages = pages;
+        this._read = false;
+    }
+    get read() {
+        return this._read;        
+    }
+
+    set read(value) {
+        this._read = value;
+    }
 }
 
 //getter and setter to read and write the "read" property of a book
-Object.defineProperty(Book.prototype, "read", {
-    get: function() {
-        return this._read;        
-    },
-    set: function(value) {
-        this._read = value;
-    }
-});
+// but refactored to just be prototype methods within the class body (but outside the constructor)
+// Object.defineProperty(Book.prototype, "read", {
+//     get: function() {
+//         return this._read;        
+//     },
+//     set: function(value) {
+//         this._read = value;
+//     }
+// });
 
 //create a new book
 function createBook(author, title, pages) {
